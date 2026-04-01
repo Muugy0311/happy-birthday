@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Ariuntuya</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sky"></div>
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+  <div class="glow glow-c"></div>
+  <div class="particles" id="particles"></div>
+
+  <main class="shell">
+    <section class="hero glass">
+      <div class="hero-top">
+        <div class="badge">04 • 02 • 00:00 • HAPPY 19TH</div>
+
+      </div>
+
+      <h1>Happy Birthday<br><span>Ariuntuya</span></h1>
+      <p class="hero-text">
+        Ariuntuya-д зориулсан, 19 насны төрсөн өдрийн хамгийн зөөлөн, хамгийн нандин бэлэг.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn btn-main" id="musicBtn" type="button">🎵 Happy Birthday ая</button>
+        <button class="btn btn-soft" id="openLetter" type="button">💌 Захидал</button>
+        <button class="btn btn-soft" id="openSurprise" type="button">🎁 Surprise</button>
+      </div>
+
+      <div class="count-grid">
+        <div class="count-card"><span id="days">00</span><small>Өдөр</small></div>
+        <div class="count-card"><span id="hours">00</span><small>Цаг</small></div>
+        <div class="count-card"><span id="minutes">00</span><small>Минут</small></div>
+        <div class="count-card"><span id="seconds">00</span><small>Секунд</small></div>
+      </div>
+
+      <div class="chips">
+        <span>♡ sweetest smile</span>
+        <span>✦ softest heart</span>
+        <span>∞ brightest future</span>
+      </div>
+    </section>
+
+    <section class="hero-cards">
+      <article class="glass card statement">
+        <p class="section-kicker">for the prettiest girl</p>
+        <h2>Ariuntuya deserves<br>something beautiful</h2>
+        <p>
+          Чиний төрсөн өдөр илүү дулаахан, илүү хөөрхөн, илүү нандин мэдрэмжээр дүүрэн байг
+        </p>
+      </article>
+
+      <article class="glass card small-card">
+        <div class="icon-wrap">♡</div>
+        <h3>Миний хүсэл</h3>
+        <p>Чи өдөр бүр өөрийгөө ямар нандин хүн бэ гэдгээ мэдэрч яваасай.</p>
+      </article>
+
+      <article class="glass card small-card">
+        <div class="icon-wrap">✿</div>
+        <h3>Her 19 era</h3>
+        <p>More glow, more peace, more love, more unforgettable memories.</p>
+      </article>
+    </section>
+
+    <section class="showcase glass">
+      <div class="showcase-left">
+        <p class="section-kicker">birthday spotlight</p>
+        <h2>Princess pink<br>birthday mood</h2>
+        <p>
+          Өнөөдөр бол чиний өдөр хайрт минь.
+        </p>
+        <div class="show-tags">
+          <span>luxury pink</span>
+          <span>romantic</span>
+          <span>dreamy</span>
+          <span>cute</span>
+        </div>
+      </div>
+
+      <div class="showcase-right">
+        <div class="photo-frame frame-1">
+          <div class="photo-text">Ariuntuya</div>
+        </div>
+        <div class="photo-stack">
+          <div class="photo-frame frame-2"><div class="mini-text">happy 19</div></div>
+          <div class="photo-frame frame-3"><div class="mini-text">pretty girl era</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="letterBox" class="glass panel hidden">
+      <p class="section-kicker">love letter</p>
+      <h2>Ariuntuya-д зориулсан захидал</h2>
+      <p>
+        Tursun uduriin mend hurgey huurhunuu margaashig zugaatai nzuudtaiga tsagiig goy 
+        unguruugei gunjeeene
+        
+      <p>
+        cmtai taniltssnda ene horvoogin hamgiin tom beleg burhnaas ogsn magadgu minii ieeduin 
+        ehner min c bh cinii tuhai bodhoor uuriin erhgui ineemseglej dogdolj chatlj bhd tsag hugtsaa 
+        unheer nud irmegiin zuurj hurdn ungurdg uulzaj bgaguc gsn cmgl aldaj bolku gedgee mash sain medjine
+      </p>
+      <p>
+        19 n nas hurcleeshude jijken huurhun ohin min hairtaishuuu huurhunuuu
+      </p>
+      <p class="signature">Happy Birthday, beautiful Ariuntuya 💗</p>
+    </section>
+
+    <section class="memory-row">
+      <article class="glass memory-card">
+        <p class="section-kicker">little truths</p>
+        <h3>Always remember</h3>
+        <ul class="fancy-list">
+          <li>Чи үнэхээр хөөрхөн.</li>
+          <li>хамгийн нандин хүн минь.</li>
+          <li>Үзэсгэлэнтэй хайрт минь.</li>
+          <li>Хайртай шүү.</li>
+        </ul>
+      </article>
+
+      
+      
+      
+      <article id="surpriseBox" class="glass memory-card surprise-card hidden">
+        <p class="section-kicker">surprise gift</p>
+        <h3>Нууц бэлэг</h3>
+        <p class="surprise-intro">
+          Чамд зориулсан жижигхэн, нандин surprise.
+        </p>
+
+        <div class="giftbox-wrap">
+          <button id="giftBoxBtn" class="giftbox" type="button">
+            <span class="gift-lid"></span>
+            <span class="gift-ribbon-v"></span>
+            <span class="gift-ribbon-h"></span>
+            <span class="gift-center">🎁</span>
+          </button>
+        </div>
+
+        <div id="giftReveal" class="gift-reveal hidden">
+          <div class="gift-ribbon">for Ariuntuya</div>
+          <div class="quote-box big-quote">“Hairtaishuuuuuuu.”</div>
+          <p class="gift-note">
+            Udr bur bngiin az jargaltai ineemsglej yvaarai gunjhenee. 💗
+          </p>
+
+          <div class="promise-box">
+            <div class="promise-star">✦</div>
+            <div>
+              <strong>Special promise:</strong>
+              Chamaig az jargaltai taiwan hamgiin huurhunuuruu ineemseglej bhiig harah.
+            </div>
+          </div>
+        </div>
+      </article>
+
+
+
+
+      <article class="glass memory-card">
+        <p class="section-kicker">a soft promise</p>
+        <h3>For her heart</h3>
+        <p>
+          I hope this new age gives you more peace, more confidence,
+          and the kind of happiness that stays.
+        </p>
+      </article>
+    </section>
+
+    <section class="timeline glass">
+      <p class="section-kicker">birthday wishes</p>
+      <h2>What I wish for Ariuntuya</h2>
+      <div class="timeline-grid">
+        <div class="wish"><span>01</span><p>өөрийгөө улам их хайрлах</p></div>
+        <div class="wish"><span>02</span><p>айдаснаасаа илүү мөрөөдөлдөө ойртох</p></div>
+        <div class="wish"><span>03</span><p>хамгийн гоё дурсамжуудаар хүрээлэгдэх</p></div>
+        <div class="wish"><span>04</span><p>үргэлж аз жаргалтай инээмсэглэх</p></div>
+      </div>
+    </section>
+
+    <section id="birthdayBox" class="glass final-box hidden">
+      <div class="final-line"></div>
+      <p class="section-kicker">the moment is here</p>
+      <h2>Happy 19th Birthday, Ariuntuya ✨</h2>
+      <p>
+        Чи өнөөдөр 19 нас хүрлээ. Энэ шинэ нас чинь хайр, аз жаргал,
+        өөртөө итгэх итгэл, хамгийн хөөрхөн дурсамжуудаар дүүрэн байх болтугай.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
